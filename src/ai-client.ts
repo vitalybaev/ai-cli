@@ -177,8 +177,10 @@ export async function generateCommands(
       console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
       console.log("📥 RESPONSE FROM AI API");
       console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
-      console.log(`\n⏱️  Response Time: ${elapsedMs.toFixed(0)}ms (${(elapsedMs / 1000).toFixed(2)}s)`);
-      
+      console.log(
+        `\n⏱️  Response Time: ${elapsedMs.toFixed(0)}ms (${(elapsedMs / 1000).toFixed(2)}s)`,
+      );
+
       // Display token usage if available
       if (data.usage) {
         console.log("\n📊 Token Usage:");
@@ -192,7 +194,7 @@ export async function generateCommands(
           console.log(`   Total: ${data.usage.total_tokens} tokens`);
         }
       }
-      
+
       console.log("\n📊 Full Response:");
       console.log(JSON.stringify(data, null, 2));
       console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n");

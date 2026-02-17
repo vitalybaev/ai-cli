@@ -84,17 +84,6 @@ export async function selectAndFillCommand(
   // Show preview of final command
   p.note(finalCommand, "Final command");
 
-  // Confirm before proceeding
-  const confirmed = await p.confirm({
-    message: "Copy this command to clipboard?",
-    initialValue: true,
-  });
-
-  if (isCancel(confirmed) || !confirmed) {
-    p.cancel("Operation cancelled.");
-    return null;
-  }
-
   return finalCommand;
 }
 
