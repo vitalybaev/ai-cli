@@ -1,0 +1,35 @@
+{
+  "name": "ai-cli",
+  "version": "1.0.0",
+  "description": "AI-powered CLI command suggester with interactive placeholders",
+  "module": "index.ts",
+  "type": "module",
+  "bin": {
+    "ai-cli": "./index.ts"
+  },
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "build": "bun build --compile --minify --sourcemap index.ts --outfile ai-cli",
+    "start": "bun index.ts"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "openai",
+    "command",
+    "generator",
+    "assistant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.0.1",
+    "commander": "^14.0.3"
+  }
+}
